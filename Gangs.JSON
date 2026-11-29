@@ -4,7 +4,7 @@
     "Grupo": 15623363,
     "MinRank": 1,
     "GangNome": "Black Dragons",
-    "MaxHealth": 5000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [225, 255, 255],
       "Borda": [0, 0, 0]
@@ -42,7 +42,7 @@
     "Grupo": 560,
     "MinRank": 2,
     "GangNome": "雪 Prezas Da Neve 雪",
-    "MaxHealth": 10000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
       "Borda": [227, 196, 255]
@@ -61,7 +61,7 @@
     "Grupo": 160045188,
     "MinRank": 2,
     "GangNome": "Arcanjos",
-    "MaxHealth": 5000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [255, 255, 255],
       "Borda": [255, 215, 0]
@@ -80,7 +80,7 @@
     "Grupo": 171141578,
     "MinRank": 5,
     "GangNome": "Ryuken",
-    "MaxHealth": 40000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [255, 0, 0],
       "Borda": [255, 255, 255]
@@ -118,7 +118,7 @@
     "Grupo": 996438302,
     "MinRank": 1,
     "GangNome": "Os Boludos",
-    "MaxHealth": 750,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
       "Borda": [139, 0, 0]
@@ -251,7 +251,7 @@
     "Grupo": 965796112,
     "MinRank": 2,
     "GangNome": "Tokyo Manji Gang",
-    "MaxHealth": 1000000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
       "Borda": [255, 255, 255]
