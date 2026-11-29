@@ -270,7 +270,7 @@
     "Grupo": 512411678,
     "MinRank": 1,
     "GangNome": "Valhalla",
-    "MaxHealth": 10000,
+    "MaxHealth": 1000,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
       "Borda": [255, 255, 255]
