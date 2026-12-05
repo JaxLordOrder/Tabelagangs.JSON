@@ -20,23 +20,23 @@
     "Items": ["Kunai", "SusanooT", "CollateralRuin", "DashCorvo", "ChuteKoku"]
   },
   {
-    "Grupo": 11,
+    "Grupo": 205876960,
     "MinRank": 2,
-    "GangNome": "SoloXV",
+    "GangNome": "NoTrack",
     "MaxHealth": 750,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [255, 105, 180]
+      "Borda": [225, 225, 0]
     },
     "Patente": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [255, 105, 180]
+      "Borda": [225, 225, 0]
     },
     "Team": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [255, 105, 180]
+      "Borda": [225, 225, 0]
     },
-    "Items": ["SusanooT", "Susanoo"]
+    "Items": ["Susanoo", "Mundo", "pisao", "DubleJump"]
   },
   {
     "Grupo": 560,
