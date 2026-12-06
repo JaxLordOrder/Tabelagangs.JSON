@@ -305,21 +305,21 @@
     "Items": ["Kunai", "SocoEletrico", "Hino", "CollateralRuin", "Rinne", "CorteCircular", "pisao", "ChuteKoku", "Susanoo"]
   },
   {
-    "Grupo": 20900,
+    "Grupo": 554052109,
     "MinRank": 2,
-    "GangNome": "Akatsuki",
+    "GangNome": "Máfia da Passione",
     "MaxHealth": 750,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [225, 255, 225]
+      "Borda": [225, 225, 0]
     },
     "Patente": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [225, 225, 225]
+      "Borda": [225, 225, 0]
     },
     "Team": {
       "Letraakakakaka": [0, 0, 0],
-      "Borda": [225, 0, 0]
+      "Borda": [225, 225, 0]
     },
     "Items": ["ChuteKoku", "Kunai", "SocoEletrico", "Hino", "CollateralRuin", "Rinne", "CorteCircular", "pisao", "Susanoo", "DoubleJump", "Mundo"]
   },
