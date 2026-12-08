@@ -96,21 +96,21 @@
     "Items": ["DoubleJump", "Kunai", "Hino", "CollateralRuin", "Rinne", "CorteCircular", "pisao", "ChuteKoku", "Mundo"]
   },
   {
-    "Grupo": 555,
+    "Grupo": 34976153,
     "MinRank": 1,
-    "GangNome": "Crimson Nebula",
+    "GangNome": "Primordial Assoc",
     "MaxHealth": 750,
     "Nome": {
-      "Letraakakakaka": [177, 156, 217],
-      "Borda": [255, 255, 255]
+      "Letraakakakaka": [170, 0, 255],
+      "Borda": [255, 0, 0]
     },
     "Patente": {
-      "Letraakakakaka": [177, 156, 217],
-      "Borda": [255, 255, 255]
+      "Letraakakakaka": [170, 0, 255],
+      "Borda": [255, 0, 0]
     },
     "Team": {
-      "Letraakakakaka": [177, 156, 217],
-      "Borda": [255, 255, 255]
+      "Letraakakakaka": [170, 0, 255],
+      "Borda": [255, 0, 0]
     },
     "Items": ["Susanoo", "Kokusen", "Rinnegan", "ChuteKoku", "CollateralRuin"]
   },
