@@ -153,23 +153,23 @@
     "Items": ["Susanoo", "CollateralRuin", "ChuteKoku"]
   },
   {
-    "Grupo": 765,
+    "Grupo": 112069840,
     "MinRank": 1,
     "GangNome": "Los Calvitos",
     "MaxHealth": 750,
     "Nome": {
-      "Letraakakakaka": [0, 255, 255],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [0, 0, 0],
+      "Borda": [0, 0, 153]
     },
     "Patente": {
-      "Letraakakakaka": [0, 255, 255],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [0, 0, 0],
+      "Borda": [0, 0, 153]
     },
     "Team": {
-      "Letraakakakaka": [0, 255, 255],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [0, 0, 0],
+      "Borda": [0, 0, 153]
     },
-    "Items": ["CorteCircular", "Mundo", "Kunai", "Impulso"]
+    "Items": ["Susanoo", "ChuteKoku", CollateralRuin"]
   },
   {
     "Grupo": 17,
