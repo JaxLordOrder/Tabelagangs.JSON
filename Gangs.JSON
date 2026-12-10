@@ -155,7 +155,7 @@
   {
     "Grupo": 112069840,
     "MinRank": 1,
-    "GangNome": "Los Calvitos",
+    "GangNome": "Goten",
     "MaxHealth": 750,
     "Nome": {
       "Letraakakakaka": [0, 0, 0],
@@ -169,7 +169,7 @@
       "Letraakakakaka": [0, 0, 0],
       "Borda": [0, 0, 153]
     },
-    "Items": ["Susanoo", "ChuteKoku", CollateralRuin"]
+    "Items": ["Susanoo", "ChuteKoku", "CollateralRuin"]
   },
   {
     "Grupo": 17,
