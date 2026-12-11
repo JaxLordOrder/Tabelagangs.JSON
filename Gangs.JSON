@@ -172,23 +172,23 @@
     "Items": ["Susanoo", "ChuteKoku", "CollateralRuin"]
   },
   {
-    "Grupo": 17,
-    "MinRank": 28,
-    "GangNome": "Renegados",
+    "Grupo": 393805211,
+    "MinRank": 1,
+    "GangNome": "Cosmic astral",
     "MaxHealth": 3000,
     "Nome": {
-      "Letraakakakaka": [170, 0, 0],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [255, 255, 255],
+      "Borda": [255, 255, 255]
     },
     "Patente": {
-      "Letraakakakaka": [255, 255, 255],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [0, 0, 0],
+      "Borda": [255, 255, 255]
     },
     "Team": {
-      "Letraakakakaka": [170, 0, 0],
-      "Borda": [0, 0, 0]
+      "Letraakakakaka": [0, 0, 0],
+      "Borda": [255, 255, 255]
     },
-    "Items": ["CorteCircular", "Mundo", "Kunai", "Impulso", "IceParadise", "ChuteVoador"]
+    "Items": ["Susanoo", "ChuteKoku", "CollateralRuin"]
   },
   {
     "Grupo": 35,
